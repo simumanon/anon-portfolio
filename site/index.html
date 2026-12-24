@@ -47,12 +47,12 @@ nav .btn{padding-block:4px;padding-left:20px;min-height:48px}
 h1{font-size:clamp(46px,6.1vw,84px);line-height:1}h1 span{display:block;white-space:nowrap}
 .side h2{font-size:clamp(24px,2.3vw,30px);line-height:1.18;letter-spacing:-.015em;margin-bottom:14px}
 .side p{color:#d5e6dc;margin-bottom:24px}
-.face{position:absolute;z-index:1;bottom:0;left:58%;translate:-50%;height:86%;aspect-ratio:868/1084;-webkit-mask:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent);mask:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent)}
+.face{position:absolute;z-index:1;bottom:0;left:calc(50% + min(8vw,98px));translate:-50%;height:86%;aspect-ratio:868/1084;-webkit-mask:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent);mask:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent)}
 .face img{width:100%;height:100%}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-block:32px 48px}
 .stats dt{font-size:clamp(24px,2.6vw,34px);font-weight:600;letter-spacing:-.02em;line-height:1.1}
 .stats dd{color:#cfe2d7;font-size:16px;line-height:1.35;margin-top:6px;max-width:24ch}
-@media(max-width:1000px){.stage{grid-template-columns:minmax(0,1fr);align-content:center;gap:26px;min-height:500px}.side{max-width:300px}.face{left:78%;height:70%;bottom:16%;-webkit-mask:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent),linear-gradient(#000 60%,transparent 98%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent),linear-gradient(#000 60%,transparent 98%);mask-composite:intersect}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}h1{font-size:clamp(46px,7.6vw,76px)}}
+@media(max-width:1180px){.stage{grid-template-columns:minmax(0,1fr);align-content:center;gap:26px;min-height:500px}.side{max-width:300px}.face{left:78%;height:70%;bottom:16%;-webkit-mask:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent),linear-gradient(#000 60%,transparent 98%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent),linear-gradient(#000 60%,transparent 98%);mask-composite:intersect}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}h1{font-size:clamp(46px,7.6vw,76px)}}
 @media(max-width:600px){nav a:not(.me):not(.btn){display:none}.stage{min-height:0;padding-top:14px;gap:0}h1{font-size:clamp(38px,12.2vw,60px)}.side{max-width:none;padding-top:min(94vw,410px)}.face{left:50%;height:auto;width:min(100%,400px);top:calc(150px + 36.6vw);bottom:auto}.hero::after{height:0}}
 </style>
 <header class="hero" id="top">
