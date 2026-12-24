@@ -1,18 +1,6 @@
-# Anon Portfolio
+# Hossain Simum Anon: portfolio
 
-Personal portfolio for **Hossain Simum Anon** — AI Content Specialist.
+Live at https://anon.anonsagent.com
 
-Live at **[anon.anonsagent.com](https://anon.anonsagent.com)**.
-
-## Stack
-- Next.js 14 (App Router), React 18, TypeScript
-- Tailwind CSS 3 + lucide-react icons
-- Deployed on GitHub Pages (static export) → **https://anon.anonsagent.com**
-
-## Run locally
-```bash
-npm install
-npm run dev
-```
-
-Built as a standalone project (separate from the Anon's Agent publication site).
+Plain HTML and CSS, no build step. Edit `site/index.html` and push to `main`; GitHub Pages deploys the `site` folder.
+The previous Next.js version is kept on the `old-portfolio` branch.
